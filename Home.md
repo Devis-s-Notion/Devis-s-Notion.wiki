@@ -1,1 +1,0 @@
-[Devis's Notion - CV Points](Spearheaded and developed a cross-functional team of 5+ professionals, driving a 20% improvement in team productivity and 32% boost in sales conversions by introducing performance metrics, agile methodologies, and fostering professional development. )Welcome to the Devis-s-Notion wiki!
